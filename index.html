@@ -1,0 +1,118 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurniCheck | Servicio Turnitin</title>
+    
+    <!-- Importar la fuente Noto Sans para mantener la misma tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Importar FontAwesome para los íconos de los botones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Importar Tailwind CSS para los estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuración personalizada de los colores de tu marca en Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandblue: '#0055FF',
+                        branddark: '#0A0A0A',
+                        brandgray: '#1A1A1A',
+                        textlight: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-b from-branddark to-brandgray text-textlight font-sans min-h-screen flex flex-col items-center justify-center p-6 antialiased selection:bg-brandblue selection:text-white">
+
+    <!-- Contenedor Principal -->
+    <main class="w-full max-w-md flex flex-col items-center">
+        
+        <!-- ==========================================
+             SECCIÓN DEL ENCABEZADO
+             ========================================== -->
+        <header class="text-center mb-12 flex flex-col items-center">
+            <!-- Nombre de la marca -->
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-center leading-tight">
+                TurniCheck <br>
+                <span class="text-3xl md:text-4xl text-gray-400 font-medium mt-2 block"> Servicio Turnitin </span>
+            </h1>
+            
+            <!-- Logo Turnitin Externo -->
+            <img src="https://instituto.aesanlucas.edu.pe/wp-content/uploads/2024/08/turnitin.png" 
+                 alt="" 
+                 class="w-48 sm:w-56 mt-8 object-contain drop-shadow-[0_0_15px_rgba(0,85,255,0.15)] rounded-lg">
+        </header>
+
+        <!-- ==========================================
+             SECCIÓN PRINCIPAL: TÍTULO
+             ========================================== -->
+        <section class="w-full text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8">
+                Contáctanos
+            </h2>
+
+            <!-- ==========================================
+                 ENLACES DE REDIRECCIÓN (BOTONES CON ÍCONOS)
+                 ========================================== -->
+            <nav class="flex flex-col gap-5 w-full">
+                
+                <!-- Botón: Página Web -->
+                <a href="https://turnicheck.github.io/Servicioturnitin/" target="_blank" rel="noopener noreferrer" 
+                   class="group relative w-full flex items-center justify-center gap-3 bg-brandgray border-2 border-brandblue text-textlight text-xl font-medium py-4 px-6 rounded-2xl transition-all duration-300 ease-out hover:bg-brandblue hover:text-white hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,85,255,0.4)]">
+                    <i class="fa-solid fa-globe text-2xl group-hover:scale-110 group-hover:rotate-3 transition-transform"></i>
+                    Página Web
+                </a>
+
+                <!-- Botón: WhatsApp -->
+                <a href="https://wa.link/efzjpv" target="_blank" rel="noopener noreferrer" 
+                   class="group relative w-full flex items-center justify-center gap-3 bg-brandgray border-2 border-brandblue text-textlight text-xl font-medium py-4 px-6 rounded-2xl transition-all duration-300 ease-out hover:bg-brandblue hover:text-white hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,85,255,0.4)]">
+                    <i class="fa-brands fa-whatsapp text-2xl group-hover:scale-110 group-hover:rotate-3 transition-transform"></i>
+                    WhatsApp
+                </a>
+
+                <!-- Botón: TikTok -->
+                <a href="https://www.tiktok.com/@turnicheckk?_r=1&_t=ZS-943fJ3GVzHQ" target="_blank" rel="noopener noreferrer" 
+                   class="group relative w-full flex items-center justify-center gap-3 bg-brandgray border-2 border-brandblue text-textlight text-xl font-medium py-4 px-6 rounded-2xl transition-all duration-300 ease-out hover:bg-brandblue hover:text-white hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,85,255,0.4)]">
+                    <i class="fa-brands fa-tiktok text-2xl group-hover:scale-110 group-hover:rotate-3 transition-transform"></i>
+                    TikTok
+                </a>
+
+                <!-- Botón: Facebook -->
+                <a href="https://www.facebook.com/share/1BxXDD9PWh/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" 
+                   class="group relative w-full flex items-center justify-center gap-3 bg-brandgray border-2 border-brandblue text-textlight text-xl font-medium py-4 px-6 rounded-2xl transition-all duration-300 ease-out hover:bg-brandblue hover:text-white hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,85,255,0.4)]">
+                    <i class="fa-brands fa-facebook-f text-2xl group-hover:scale-110 group-hover:rotate-3 transition-transform"></i>
+                    Facebook
+                </a>
+
+                <!-- Botón: Instagram -->
+                <a href="https://www.instagram.com/turnicheckkk?igsh=MTVrOHlyOWdtZ2p1cg==" target="_blank" rel="noopener noreferrer" 
+                   class="group relative w-full flex items-center justify-center gap-3 bg-brandgray border-2 border-brandblue text-textlight text-xl font-medium py-4 px-6 rounded-2xl transition-all duration-300 ease-out hover:bg-brandblue hover:text-white hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,85,255,0.4)]">
+                    <i class="fa-brands fa-instagram text-2xl group-hover:scale-110 group-hover:rotate-3 transition-transform"></i>
+                    Instagram
+                </a>
+
+            </nav>
+        </section>
+        
+        <!-- Footer opcional para dar un cierre visual -->
+        <footer class="mt-12 text-gray-500 text-sm">
+            &copy; 2026 TurniCheck
+        </footer>
+
+    </main>
+
+</body>
+</html>
